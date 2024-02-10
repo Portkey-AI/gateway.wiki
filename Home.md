@@ -1,1 +1,1 @@
-Welcome to the Rubeus wiki!
+Welcome to the Gateway wiki!
