@@ -1,4 +1,4 @@
-![wiki-3](https://github.com/user-attachments/assets/f14db494-de35-4fff-8e8c-37df191b4386)
+![wiki-3](https://github.com/user-attachments/assets/661c3eaa-bb63-4119-b548-8cd9e770aee4)
 
 # Introduction
 
@@ -25,9 +25,9 @@ We built the Gateway such that it does not affect the core LLM behaviour in any 
 * Outputs could violate privacy or data protection norms
 * Outputs could be harmful to the org
 
-## This is the Biggest Missing Component
+## This is a Big Missing Component
 
-When it comes to taking AI apps to prod - this, we believe, is THE BIGGEST missing component. [Chip Huyen](https://huyenchip.com/2024/07/25/genai-platform.html?ref=portkey.ai) recently wrote a definitive guide on "Building a Gen AI Platform" - and she pointed it out as well:
+When it comes to taking AI apps to prod - this, we believe, is _the biggest_ missing component. [Chip Huyen](https://huyenchip.com/2024/07/25/genai-platform.html?ref=portkey.ai) recently wrote a definitive guide on "Building a Gen AI Platform" - and she pointed it out as well:
 
 ![image](https://github.com/user-attachments/assets/ee771142-4ae7-422c-81c4-6b3b0e7f6c26)
 
@@ -45,15 +45,13 @@ You can orchestrate your LLM requests bassed on the Guardrail's verdict, and han
 
 **Interoperability**, **Routing**, and **Guardrails** - combined on the **Gateway**.
 
-## We are no experts in Guardrails
+## But We are no experts in Guardrails
 
 We believe Gateway is the critical tooling evey AI developer will need - but that's a far cry from having the right expertise to steer and evaluate LLM behavior. Which is why, we are is partnering with some of the world's best AI guardrails platforms to make them available on Portkey Gateway.
 
-![image](https://github.com/user-attachments/assets/a79275ab-8382-4706-ab37-baf50e3e0223)
+![CleanShot 2024-08-14 at 19 40 48@2x](https://github.com/user-attachments/assets/b0b308af-10d3-4432-9323-ceb86c8187f1)
 
-***
-
-# Available on Portkey App & on Open Source
+## Available on Portkey App & on Open Source
 
 Guardrails are now available on our open source project for you to try out, as well as available for free on Portkey's hosted app. Check out the [Plugins folder](https://github.com/Portkey-AI/gateway/tree/main/plugins) and take a deep dive with all that's possible! Explore [Guardrail docs here](https://docs.portkey.ai/docs/product/guardrails).
 
