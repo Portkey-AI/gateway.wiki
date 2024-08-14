@@ -10,7 +10,7 @@ About a year ago, we started Portkey to solve a problem we'd faced ourselves —
 * When you wanted to try out a new model, it took forever to integrate
 * And finally, the LLM output itself was often not reliable enough to use in production
 
-We started building Portkey to solve these "ops" challenges, and we did it in our own way, with our opinionated, open source AI Gateway. (that reminds - have you starred this repo?)
+We started building Portkey to solve these "ops" challenges, and we did it in our own way, with our opinionated, open source AI Gateway. (that reminds - have you starred this repo? 😬)
 
 ## The Gateway Today Moves The Needle
 
@@ -58,6 +58,8 @@ That's why we're partnering with some of the world's best AI guardrails platform
 Guardrails are now available on our open source repo for you to try out, as well as free on Portkey's hosted app. 
 
 Check out the [Plugins folder](https://github.com/Portkey-AI/gateway/tree/main/plugins) and take a deep dive into all that's possible! You can also explore our [Guardrail docs here](https://docs.portkey.ai/docs/product/guardrails).
+
+And while you do that, please don't forget to star this repo!
 
 This development is a significant step towards closing a crucial production gap that many companies face — and it's just the beginning!
 
