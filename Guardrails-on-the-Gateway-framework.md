@@ -41,7 +41,7 @@ What happens, when you bring,
 
 ![wiki](https://github.com/user-attachments/assets/2466794a-2d74-4a10-a514-55c9aad6c08e)
 
-You can orchestrate your LLM requests bassed on the Guardrail's verdict, and handle LLM behavior EXACTLY as you want.
+You can orchestrate your LLM requests bassed on the Guardrail's verdict, and **enforce** LLM behavior EXACTLY as you want, in **real-time**.
 
 **Interoperability**, **Routing**, and **Guardrails** - combined on the **Gateway**.
 
