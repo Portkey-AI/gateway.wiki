@@ -10,7 +10,7 @@ About a year ago, we started Portkey to solve a problem we'd faced ourselves —
 * When you wanted to try out a new model, it took forever to integrate
 * And finally, the LLM output itself was often not reliable enough to use in production
 
-We started building Portkey to solve these "ops" challenges, and we did it in our own way, with our opinionated, open source AI Gateway.
+We started building Portkey to solve these "ops" challenges, and we did it in our own way, with our opinionated, open source AI Gateway. (that reminds - have you starred this repo?)
 
 ## The Gateway Today Moves The Needle
 
