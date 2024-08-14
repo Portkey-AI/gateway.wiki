@@ -14,20 +14,20 @@ We started building Portkey to solve these "ops" challenges, and we did it in ou
 
 ## The Gateway Today Moves The Needle
 
-With Portkey Gateway, we now process billions of LLM tokens every day, and help hundreds of companies take their AI apps to production. Teams use Portkey to debug fast, iterate fast, handle API failures, and much more!
+With Portkey Gateway, we now process billions of LLM tokens every day, and help hundreds of companies take their AI apps to production. 
+
+Teams use Portkey to debug fast, iterate fast, handle API failures, and much more!
 
 ## But, The Problem Remains
 
-We built the Gateway such that it does not affect the core LLM behaviour in any way. Portkey does request/response transformations across 200+ different LLMs today, while making them more robust. The core LLM behavior, however, still remains as unpredictable as it gets -
+We built the Gateway to avoid affecting core LLM behavior. Portkey performs request/response transformations across 200+ different LLMs today, making them more robust. However, the core LLM behavior remains unpredictable:
 
 * Outputs can be complete hallucinations or factually inaccurate
-* Outputs could be biased
-* Outputs could violate privacy or data protection norms
-* Outputs could be harmful to the org
+* Results may show bias, violate privacy norms, or potentially harm the organization
 
-## This is a Big Missing Component
+## This is the Biggest Missing Component
 
-When it comes to taking AI apps to prod - this, we believe, is _the biggest_ missing component. [Chip Huyen](https://huyenchip.com/2024/07/25/genai-platform.html?ref=portkey.ai) recently wrote a definitive guide on "Building a Gen AI Platform" - and she pointed it out as well:
+When it comes to taking AI apps to production, we believe this unpredictability is THE BIGGEST missing component. [Chip Huyen](https://huyenchip.com/2024/07/25/genai-platform.html?ref=portkey.ai) recently wrote a definitive guide on "Building a Gen AI Platform" and highlighted this issue:
 
 ![image](https://github.com/user-attachments/assets/ee771142-4ae7-422c-81c4-6b3b0e7f6c26)
 
@@ -37,27 +37,33 @@ When it comes to taking AI apps to prod - this, we believe, is _the biggest_ mis
 
 What happens, when you bring,
 
-## Guardrails Inside the Gateway?
+## What Happens When You Bring Guardrails Inside the Gateway?
+
+Guardrails are systems that help control and guide LLM outputs. By integrating them into the Gateway, we can create a powerful solution:
 
 ![wiki](https://github.com/user-attachments/assets/2466794a-2d74-4a10-a514-55c9aad6c08e)
 
-You can orchestrate your LLM requests based on the Guardrail's verdict, and **enforce** LLM behavior EXACTLY as you want, in **real-time**.
+With this integration, you can orchestrate your LLM requests based on the Guardrail's verdict, handling LLM behavior EXACTLY as you want. This combination brings together **Interoperability**, **Routing**, and **Guardrails** on the Gateway.
 
-**Interoperability**, **Routing**, and **Guardrails** - combined on the **Gateway**.
+## But, we are no experts in Guardrails
 
-## But We are no experts in Guardrails
+We believe Gateway is critical tooling every AI developer will need. However, we recognize that steering and evaluating LLM behavior requires specialized expertise.
 
-We believe Gateway is the critical tooling every AI developer will need - but that's a far cry from having the right expertise to steer and evaluate LLM behavior. Which is why, we are partnering with some of the world's best AI guardrails platforms to make them available on Portkey Gateway.
+That's why we're partnering with some of the world's best AI guardrails platforms to make them available on Portkey Gateway.
 
 ![CleanShot 2024-08-14 at 19 40 48@2x](https://github.com/user-attachments/assets/b0b308af-10d3-4432-9323-ceb86c8187f1)
 
 ## Available on Portkey App & on Open Source
 
-Guardrails are now available on our open source project for you to try out, as well as available for free on Portkey's hosted app. Check out the [Plugins folder](https://github.com/Portkey-AI/gateway/tree/main/plugins) and take a deep dive with all that's possible! Explore [Guardrail docs here](https://docs.portkey.ai/docs/product/guardrails).
+Guardrails are now available on our open source repo for you to try out, as well as free on Portkey's hosted app. 
 
-This is a step towards closing a crucial production gap that many companies face. And this is just the beginning!  As we move forward, continuous learning, adaptation, and collaboration will be key to addressing the complex challenges that lie ahead.
+Check out the [Plugins folder](https://github.com/Portkey-AI/gateway/tree/main/plugins) and take a deep dive into all that's possible! You can also explore our [Guardrail docs here](https://docs.portkey.ai/docs/product/guardrails).
 
-We're excited to see how the community adopts and adapts these concepts, and we look forward to continuing this important conversation about the future of AI APIs!
+This development is a significant step towards closing a crucial production gap that many companies face — and it's just the beginning!
+
+As we move forward, continuous learning, adaptation, and collaboration will be key to addressing the complex challenges that lie ahead.
+
+We're excited to see how the community adopts and adapts these concepts. We look forward to continuing this important conversation about the future of AI APIs!
 
 
 
